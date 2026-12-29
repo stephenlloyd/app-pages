@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Softkeep — Private on-device transcription</title>
+  <meta name="description" content="Softkeep turns speech into text on your device. Your words never leave the phone." />
+  <style>
+    :root {
+      --canvas: #F6F5F2;
+      --ink: #141414;
+      --muted: #6E6E6A;
+      --accent: #0D9488;
+      --line: #E6E4DF;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+      background: linear-gradient(165deg, #f8f7f4 0%, #eef6f4 45%, #f6f5f2 100%);
+      color: var(--ink);
+      min-height: 100vh;
+    }
+    main {
+      max-width: 40rem;
+      margin: 0 auto;
+      padding: 4.5rem 1.5rem 5rem;
+    }
+    .brand {
+      font-size: clamp(2.6rem, 8vw, 3.6rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      margin: 0 0 0.35rem;
+    }
+    .brand span { color: var(--accent); font-style: italic; font-weight: 600; }
+    .tag {
+      font-family: system-ui, sans-serif;
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin: 0 0 2rem;
+    }
+    p {
+      font-family: system-ui, sans-serif;
+      line-height: 1.55;
+      color: var(--ink);
+      font-size: 1.05rem;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.25rem;
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--line);
+      font-family: system-ui, sans-serif;
+    }
+    a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 3rem;
+      font-family: system-ui, sans-serif;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1 class="brand">Soft<span>keep</span></h1>
+    <p class="tag">Private on-device transcription</p>
+    <p>Softkeep turns speech into text entirely on your device. Record or import audio, then transcribe offline — no account, no backend, nothing uploaded for transcription.</p>
+    <p>Your words never leave the phone.</p>
+    <nav>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html#delete">Deleting your data</a>
+    </nav>
+    <footer>
+      Stephen Lloyd · United Kingdom · <a href="mailto:support@uppr.fit">support@uppr.fit</a>
+    </footer>
+  </main>
+</body>
+</html>
