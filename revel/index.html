@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>REVEL — Old Photo Restore &amp; Colorize</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --canvas: #f7f6f3;
+      --ink: #1a1a1a;
+      --muted: #6f6b66;
+      --line: #e7e4de;
+      --accent: #b85a3a;
+      --surface: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(120% 80% at 10% -10%, #f3e6df 0%, transparent 55%),
+        linear-gradient(180deg, #fbfaf7 0%, var(--canvas) 40%, #efebe4 100%);
+      color: var(--ink);
+      font-family: "Figtree", "Segoe UI", system-ui, sans-serif;
+      line-height: 1.55;
+    }
+    main {
+      max-width: 36rem;
+      margin: 0 auto;
+      padding: 4.5rem 1.35rem 5rem;
+    }
+    .brand {
+      font-family: Georgia, "Times New Roman", serif;
+      font-style: italic;
+      font-size: clamp(2.75rem, 12vw, 3.6rem);
+      letter-spacing: -0.03em;
+      color: var(--accent);
+      margin: 0 0 0.85rem;
+      line-height: 0.95;
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.85rem, 7vw, 2.35rem);
+      letter-spacing: -0.02em;
+      margin: 0 0 0.75rem;
+      line-height: 1.1;
+      font-weight: 700;
+    }
+    .lead {
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin: 0 0 2rem;
+      max-width: 28rem;
+    }
+    nav {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+    a.card {
+      display: block;
+      text-decoration: none;
+      color: var(--ink);
+      background: color-mix(in srgb, var(--surface) 88%, transparent);
+      border: 1px solid var(--line);
+      border-radius: 1rem;
+      padding: 1.1rem 1.2rem;
+    }
+    a.card strong {
+      display: block;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.2rem;
+      margin-bottom: 0.2rem;
+    }
+    a.card span { color: var(--muted); font-size: 0.95rem; }
+    footer {
+      margin-top: 2.75rem;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    footer a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="brand">REVEL</p>
+    <h1>Old Photo Restore &amp; Colorize</h1>
+    <p class="lead">Scratch repair and natural colour, privately on your phone. No upload for restores.</p>
+    <nav>
+      <a class="card" href="privacy.html">
+        <strong>Privacy policy</strong>
+        <span>On-device processing. No personal data collected by REVEL.</span>
+      </a>
+      <a class="card" href="support.html">
+        <strong>Support</strong>
+        <span>Email support@uppr.fit for help with restores or purchases.</span>
+      </a>
+    </nav>
+    <footer>
+      Part of <a href="https://stephenlloyd.github.io/app-pages/">app-pages</a> ·
+      Operator: Stephen Lloyd · <a href="mailto:support@uppr.fit">support@uppr.fit</a>
+    </footer>
+  </main>
+</body>
+</html>
