@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SkiTrack — Piste maps & battery-smart GPS</title>
+  <meta name="description" content="SkiTrack: Alps piste maps and glove-friendly GPS ski tracking. Tracks stay on your phone." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #0b1c2c;
+      --glacier: #0e7490;
+      --snow: #f5f7fa;
+      --mist: #5b6b7c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Source Sans 3", system-ui, sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(1200px 600px at 10% -10%, #d8eef5 0%, transparent 55%),
+        radial-gradient(900px 500px at 100% 0%, #e8f4f8 0%, transparent 50%),
+        linear-gradient(180deg, #eef5f8 0%, var(--snow) 40%, #e7eef3 100%);
+      min-height: 100vh;
+    }
+    header, main, footer { max-width: 720px; margin: 0 auto; padding: 1.25rem 1.25rem; }
+    header { padding-top: 2.5rem; }
+    .brand {
+      font-family: Sora, sans-serif;
+      font-weight: 700;
+      font-size: clamp(2.4rem, 8vw, 3.4rem);
+      letter-spacing: -0.03em;
+      margin: 0 0 0.5rem;
+      color: var(--ink);
+    }
+    .lead { font-size: 1.15rem; color: var(--mist); max-width: 36rem; line-height: 1.45; margin: 0 0 1.75rem; }
+    .cta {
+      display: inline-block;
+      background: var(--glacier);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.85rem 1.25rem;
+      border-radius: 12px;
+    }
+    .cta:hover { filter: brightness(1.05); }
+    section { margin: 2.5rem 0; }
+    h2 { font-family: Sora, sans-serif; font-size: 1.25rem; margin: 0 0 0.6rem; }
+    p, li { line-height: 1.55; color: var(--ink); }
+    ul { padding-left: 1.1rem; }
+    footer {
+      border-top: 1px solid #d5dee6;
+      margin-top: 3rem;
+      padding-bottom: 2.5rem;
+      color: var(--mist);
+      font-size: 0.95rem;
+    }
+    footer a { color: var(--glacier); }
+    .attr { font-size: 0.85rem; color: var(--mist); margin-top: 1rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 class="brand">SkiTrack</h1>
+    <p class="lead">Piste maps and battery-smart GPS for a real ski day. Live speed, run list, day summary — tracks stay on your phone.</p>
+    <a class="cta" href="mailto:support@uppr.fit">Contact support</a>
+  </header>
+  <main>
+    <section>
+      <h2>What it does</h2>
+      <ul>
+        <li>Colour-coded piste maps for Alps resorts</li>
+        <li>Glove-friendly live speed HUD with hold-to-stop</li>
+        <li>Adaptive GPS that stays quieter on lifts</li>
+        <li>Day summary and shareable cards with SkiTrack Pro</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Developer</h2>
+      <p>Stephen Lloyd · United Kingdom<br />
+      Support: <a href="mailto:support@uppr.fit">support@uppr.fit</a></p>
+      <p>
+        <a href="privacy.html">Privacy</a> ·
+        <a href="privacy.html#delete">Delete your data</a> ·
+        <a href="support.html">Support</a>
+      </p>
+    </section>
+    <p class="attr">Map data © OpenStreetMap contributors · OpenSkiMap (ODbL). Base map tiles attributed in-app.</p>
+  </main>
+  <footer>
+    <p>© SkiTrack · Stephen Lloyd. Staged for <code>https://stephenlloyd.github.io/app-pages/skitrack/</code></p>
+  </footer>
+</body>
+</html>

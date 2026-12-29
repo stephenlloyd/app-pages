@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy — SkiTrack</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    :root { --ink:#0b1c2c; --glacier:#0e7490; --snow:#f5f7fa; --mist:#5b6b7c; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Source Sans 3", system-ui, sans-serif;
+      color: var(--ink);
+      background: linear-gradient(180deg, #eef5f8, var(--snow));
+      line-height: 1.55;
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 2rem 1.25rem 3rem; }
+    h1, h2 { font-family: Sora, sans-serif; }
+    h1 { font-size: 2rem; margin-bottom: 0.25rem; }
+    h2 { font-size: 1.15rem; margin-top: 2rem; }
+    a { color: var(--glacier); }
+    .meta { color: var(--mist); margin-bottom: 1.5rem; }
+    #delete {
+      scroll-margin-top: 1rem;
+      padding: 1rem 1.1rem;
+      border-left: 4px solid var(--glacier);
+      background: #e8f4f8;
+      border-radius: 0 12px 12px 0;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p><a href="index.html">← SkiTrack</a></p>
+    <h1>Privacy policy</h1>
+    <p class="meta">Last updated: 29 December 2026 · Developer: Stephen Lloyd (UK)</p>
+
+    <h2>Summary</h2>
+    <p>SkiTrack is a ski maps and GPS tracking app. Precise location is used while you track a ski day. Track points and day summaries are stored on your device. This release does not upload your tracks to a SkiTrack cloud service.</p>
+
+    <h2>Location</h2>
+    <p><strong>Precise location</strong> is collected while tracking (foreground / location foreground service) to compute speed, runs, lifts, vertical, and map position. It is stored on-device only. It is not sold and is not used for advertising. The app does not request the advertising ID (<code>AD_ID</code> permission is removed).</p>
+
+    <h2>Purchases</h2>
+    <p>Optional SkiTrack Pro is sold through Google Play / Apple. Payment is handled by the store. Entitlement checks may use RevenueCat so the app can unlock Pro features. We do not store your card details.</p>
+
+    <h2>Maps</h2>
+    <p>Map tiles and piste geometry may be fetched over the network. Map data © OpenStreetMap contributors and OpenSkiMap, licensed under ODbL. Offline packs (Pro) are stored on your device.</p>
+
+    <h2 id="delete">Delete your data</h2>
+    <div>
+      <p>To delete SkiTrack data:</p>
+      <ol>
+        <li>In the app, open <strong>History</strong> and remove individual ski days if available; and/or</li>
+        <li>Clear the app’s storage in Android/iOS settings, or uninstall the app (this removes on-device tracks and offline packs).</li>
+      </ol>
+      <p>For help, email <a href="mailto:support@uppr.fit?subject=SkiTrack%20data%20deletion">support@uppr.fit</a> with subject “SkiTrack data deletion”. Include your store account email if the request relates to a subscription. Store refunds and subscription cancellation are managed in Google Play or the App Store.</p>
+    </div>
+
+    <h2>Contact</h2>
+    <p>Stephen Lloyd · United Kingdom<br />
+    <a href="mailto:support@uppr.fit">support@uppr.fit</a> · <a href="support.html">Support page</a></p>
+  </main>
+</body>
+</html>
